@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zone Companion for Lovable</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <img class="logo" src="icons/icon128.png" alt="">
+      <div class="hero-text">
+        <p class="eyebrow">By Aazim Ameen</p>
+        <h1>Zone Companion</h1>
+        <p class="sub">For Lovable builders</p>
+      </div>
+      <span class="local-pill"><span class="dot"></span>Local only</span>
+    </header>
+
+    <section class="card current" aria-labelledby="current-title">
+      <div class="card-head">
+        <h2 id="current-title">Current tab</h2>
+        <span id="tabState" class="state">Checking…</span>
+      </div>
+      <p id="tabTitle" class="tab-title">Looking at your active tab</p>
+      <p id="tabMeta" class="tab-meta">No account data is read or sent anywhere.</p>
+      <div class="actions">
+        <button id="openLovable" class="primary" type="button">Open Lovable</button>
+        <button id="saveShortcut" class="ghost" type="button">Save shortcut</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="prompts-title">
+      <div class="card-head">
+        <h2 id="prompts-title">Prompt starters</h2>
+        <span class="hint">Tap to copy</span>
+      </div>
+      <div class="prompt-list">
+        <button class="prompt" type="button" data-prompt="Build a polished, responsive landing page for my product. Use a clear hero, social proof, features, pricing, FAQ, and a strong call to action. Keep the design modern and accessible.">
+          <strong>Landing page</strong><span>Hero, proof, pricing, FAQ</span>
+        </button>
+        <button class="prompt" type="button" data-prompt="Review this app for mobile responsiveness. Fix overflow, tap targets, spacing, and typography so every screen works cleanly from 360px to desktop.">
+          <strong>Responsive fix</strong><span>Mobile layout and spacing</span>
+        </button>
+        <button class="prompt" type="button" data-prompt="Add secure email authentication with sign up, sign in, sign out, protected routes, and clear error states. Keep the user experience simple.">
+          <strong>Authentication</strong><span>Sign in and protected routes</span>
+        </button>
+        <button class="prompt" type="button" data-prompt="Improve this interface like a senior product designer: stronger hierarchy, consistent spacing, better empty states, accessible contrast, and one clear primary action per screen.">
+          <strong>Design polish</strong><span>Hierarchy, spacing, contrast</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="saved-title">
+      <div class="card-head">
+        <h2 id="saved-title">Saved shortcuts</h2>
+        <button id="clearShortcuts" class="text-btn" type="button">Clear</button>
+      </div>
+      <div id="shortcutList" class="shortcut-list"></div>
+      <p id="emptyShortcuts" class="empty">Save a Lovable project tab and it will appear here.</p>
+    </section>
+
+    <footer>
+      <span>Private by design · No server · No tracking</span>
+      <a href="https://github.com/aazimameen1122/zone-companion-for-lovable" target="_blank" rel="noreferrer">GitHub</a>
+    </footer>
+    <p id="toast" class="toast" role="status" aria-live="polite"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
